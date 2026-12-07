@@ -1,0 +1,7 @@
+strands-agents
+strands-agents-tools==0.8.12
+uv
+boto3
+bedrock-agentcore
+bedrock-agentcore-starter-toolkit
+pymysql
